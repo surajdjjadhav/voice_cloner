@@ -1,0 +1,7 @@
+audio/
+*.mp3
+*.wav
+*.flac
+venv/
+clone_voice/
+__pycache__/
